@@ -1,2 +1,0 @@
-# MediCare
-hospital management system 
